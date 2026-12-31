@@ -243,6 +243,7 @@ footer .w{justify-content:center;text-align:center}
 /* v16: blend the photo into the navy page, no box edges */
 .bgp::before{content:"";position:absolute;inset:-14% -12% -20% -22%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(36,76,120,.6),rgba(30,64,104,.3) 55%,transparent)}
 @media(max-width:900px){.hero .bgp img{border-radius:0;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 13%,#000 90%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 9%,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 13%,#000 90%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 9%,#000 70%,transparent 100%);mask-composite:intersect}}
+@media(min-width:901px){.bgp img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 24%),linear-gradient(to top,transparent 0,transparent 5%,#000 30%),linear-gradient(to bottom,transparent 0,#000 16%);mask-image:linear-gradient(to right,transparent 0,#000 24%),linear-gradient(to top,transparent 0,transparent 5%,#000 30%),linear-gradient(to bottom,transparent 0,#000 16%)}}
 </style>
 </head>
 <body>
